@@ -1,0 +1,86 @@
+body {
+    background-image: url("/CAR.webp");
+    background-size: cover;
+    color: white; 
+    font-family: Arial, sans-serif;
+    padding-top: 90px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+
+.yellow-bold {
+    color: yellow;
+    font-weight: bold;
+}
+
+.pink-bold {
+    color: pink;
+    font-weight: bold;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    background-color:darksalmon;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: lightgray;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:black; /* dark blue/navy background */
+    padding: 15px 30px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+  }
+ 
+  .logo {
+    color:lightpink;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 8px 10px;
+    transition: 0.3s ease;
+  }
+  
+  .nav-links li a:hover {
+    color:hotpink;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+  }
+  
